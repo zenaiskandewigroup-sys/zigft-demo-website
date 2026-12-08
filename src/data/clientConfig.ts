@@ -15,7 +15,7 @@ export interface ImageAsset {
 const asset = (filename: string, description: string, assignedPage: string, assignedSection: string, ratio: string, altText: string, objectPosition = 'center'): ImageAsset => ({ filename, path: `/${filename}`, description, assignedPage, assignedSection, recommendedAspectRatio: ratio, objectPosition, altText })
 
 export const images = {
-  logo: asset('logo.png', 'swapanda studio wordmark; replace with a client logo while preserving filename.', 'All pages', 'Desktop and mobile navigation, footer', '3:1', 'RUANGARA Architecture & Design Studio logo'),
+  logo: asset('logo.png', 'RUANGARA studio wordmark; replace with a client logo while preserving filename.', 'All pages', 'Desktop and mobile navigation, footer', '3:1', 'RUANGARA Architecture & Design Studio logo'),
   hero: asset('hero.jpg', 'Contemporary tropical concrete home beside reflecting pools and lush greenery.', 'Home', 'Main hero', '16:9', 'Contemporary tropical residence framed by greenery', 'center 55%'),
   about: asset('about.jpg', 'Light-filled architecture studio with drawings, models, and material studies.', 'About', 'Studio introduction', '4:3', 'Architectural studio filled with models and drawings'),
   services: asset('services.jpg', 'Refined contemporary interior with natural stone, wood, and glazing.', 'Services', 'Introduction', '16:9', 'Contemporary interior with natural materials'),
@@ -38,7 +38,7 @@ export const images = {
 } as const
 
 export const clientConfig = {
-  brand: { name: 'RUANGARA', fullName: 'RUANGARA Architecture & Design Studio', tagline: 'Architecture that connects people, space, and nature.', positioning: 'An independent architecture and interior design studio focused on thoughtful, contextual, functional, and timeless spatial experiences.', colors: { background: '#F7F6F2', stone: '#EAE8E1', ink: '#242424', muted: '#77756F', accent: '#70775D' }, fonts: { display: 'Georgia', body: 'Arial' } },
+  brand: { name: 'testing gemini', fullName: 'RUANGARA Architecture & Design Studio', tagline: 'Architecture that connects people, space, and nature.', positioning: 'An independent architecture and interior design studio focused on thoughtful, contextual, functional, and timeless spatial experiences.', colors: { background: '#F7F6F2', stone: '#EAE8E1', ink: '#242424', muted: '#77756F', accent: '#70775D' }, fonts: { display: 'Georgia', body: 'Arial' } },
   contact: { email: 'hello@ruangara.example', instagram: '@ruangara.studio', instagramUrl: 'https://instagram.com/ruangara.studio', location: 'Bandung, Indonesia', whatsappNumber: '', whatsappPlaceholder: 'Add your WhatsApp number in src/data/clientConfig.ts', defaultWhatsAppMessage: 'Hello RUANGARA, I would like to discuss a project.' },
   navigation: { items: [{ label: 'Studio', href: '/about' }, { label: 'Services', href: '/services' }, { label: 'Works', href: '/projects' }, { label: 'Journal', href: '/journal' }, { label: 'Contact', href: '/contact' }], menuLabel: 'Open navigation', closeLabel: 'Close navigation' },
   demo: { enabled: true, desktopRibbon: 'WEBSITE DEMO BY ZIGFT STUDIO', mobileLabel: 'WEBSITE DEMO BY ZIGFT STUDIO', footerText: 'Concept Website by ZIGFT Studio', attributionUrl: 'https://v0-zigft-studio-agency.vercel.app' },
