@@ -1,0 +1,6 @@
+import { ArrowUpRight } from 'lucide-react'
+import { clientConfig as c } from '@/data/clientConfig'
+import { Eyebrow, LocalImage, SiteFrame } from '@/components/site'
+
+export const metadata = { title: `Journal — ${c.brand.name}`, description: c.journal.description }
+export default function JournalPage() { return <SiteFrame><main className="inner-page journal-page"><section className="listing-heading"><Eyebrow>Field notes · Journal</Eyebrow><h1>{c.journal.heading}</h1><p>{c.journal.description}</p></section><div className="journal-grid journal-list">{c.journal.articles.map((article, index) => <article className={`journal-card journal-card-${index + 1}`} key={article.slug}><div className="journal-image"><LocalImage src={article.image} alt={article.title}/></div><span className="journal-category">{article.category} <i>·</i> 0{index + 1}</span><h2>{article.title}</h2><p>{article.description}</p><div className="article-body">{article.content.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div><a className="read-link" href="#contact">Continue the conversation <ArrowUpRight size={14}/></a></article>)}</div><p className="journal-note">Editorial writing shown here is original fictional demonstration content.</p></main><div id="contact"/></SiteFrame> }

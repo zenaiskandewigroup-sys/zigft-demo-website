@@ -1,0 +1,6 @@
+import Link from 'next/link'
+import { ArrowUpRight } from 'lucide-react'
+import { clientConfig as c, images } from '@/data/clientConfig'
+import { Eyebrow, LocalImage, PageHero, SiteFrame } from '@/components/site'
+
+export default function ProcessPage() { return <SiteFrame><main className="inner-page"><PageHero eyebrow="Our approach" title={c.process.heading} description={c.process.description} image={images.process.path} imageAlt={images.process.altText}/><section className="process-intro"><Eyebrow>A considered sequence</Eyebrow><p>Every project is different. Our process creates a clear framework for listening, exploring, refining, and making—shaped around the needs of each brief.</p></section>{c.sections.showProcess && <section className="process-list">{c.process.steps.map((step, index) => <article className="process-step" key={step.title}><span>0{index + 1}</span><h2>{step.title}</h2><p>{step.description}</p><span className="process-mark">{index === c.process.steps.length - 1 ? '↗' : '—'}</span></article>)}</section>}<section className="process-close"><div><Eyebrow>Ready to begin?</Eyebrow><h2>A good first step<br/>is a conversation.</h2></div><Link className="button button-dark" href="/contact">Tell us about your project <ArrowUpRight size={16}/></Link></section></main></SiteFrame> }
