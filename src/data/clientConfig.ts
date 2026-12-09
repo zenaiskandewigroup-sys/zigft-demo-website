@@ -15,7 +15,7 @@ export interface ImageAsset {
 const asset = (filename: string, description: string, assignedPage: string, assignedSection: string, ratio: string, altText: string, objectPosition = 'center'): ImageAsset => ({ filename, path: `/${filename}`, description, assignedPage, assignedSection, recommendedAspectRatio: ratio, objectPosition, altText })
 
 export const images = {
-  logo: asset('logo.png', 'RUANGARA studio wordmark; replace with a client logo while preserving filename.', 'All pages', 'Desktop and mobile navigation, footer', '3:1', 'RUANGARA Architecture & Design Studio logo'),
+  logo: asset('logo.png', 'ZIGFT STUDIO studio wordmark; replace with a client logo while preserving filename.', 'All pages', 'Desktop and mobile navigation, footer', '3:1', 'RUANGARA Architecture & Design Studio logo'),
   hero: asset('hero.jpg', 'Contemporary tropical concrete home beside reflecting pools and lush greenery.', 'Home', 'Main hero', '16:9', 'Contemporary tropical residence framed by greenery', 'center 55%'),
   about: asset('about.jpg', 'Light-filled architecture studio with drawings, models, and material studies.', 'About', 'Studio introduction', '4:3', 'Architectural studio filled with models and drawings'),
   services: asset('services.jpg', 'Refined contemporary interior with natural stone, wood, and glazing.', 'Services', 'Introduction', '16:9', 'Contemporary interior with natural materials'),
