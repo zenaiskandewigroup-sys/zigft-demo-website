@@ -11,9 +11,20 @@ export const metadata: Metadata = {
   applicationName: c.brand.name,
 
   icons: {
-    icon: '/favicon.ico',
-    apple: '/apple-icon.png',
-  },
+  icon: [
+    {
+      url: '/centinel-icon.png',
+      type: 'image/png',
+      sizes: '512x512',
+    },
+  ],
+  shortcut: '/centinel-icon.png',
+  apple: [
+    {
+      url: '/centinel-icon.png',
+    },
+  ],
+},
 
   openGraph: {
     title: c.seo.title,
